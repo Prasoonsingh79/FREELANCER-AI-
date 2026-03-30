@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-pink-50 text-blue-950 antialiased font-sans m-0 overflow-x-hidden transition-colors duration-500;
+    background-image:
+      radial-gradient(circle at 10% 20%, rgba(114, 214, 244, 0.15), transparent 30%),
+      radial-gradient(circle at 90% 40%, rgba(234, 162, 74, 0.15), transparent 35%),
+      radial-gradient(circle at 50% 90%, rgba(166, 232, 99, 0.15), transparent 45%);
+    background-attachment: fixed;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/60 backdrop-blur-xl border border-pink-200/50 shadow-xl shadow-pink-900/5 transition-all duration-300 hover:border-pink-300 hover:bg-white/80 hover:-translate-y-1;
+}
